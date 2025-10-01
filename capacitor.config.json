@@ -1,0 +1,16 @@
+{
+  "appId": "com.example.mememaker",
+  "appName": "Meme Maker",
+  "webDir": "dist",
+  "plugins": {
+    "Camera": {
+      "permissions": ["camera", "photos"]
+    },
+    "Filesystem": {
+      "permissions": ["read_external_storage", "write_external_storage"]
+    },
+    "Share": {
+      "permissions": []
+    }
+  }
+}
